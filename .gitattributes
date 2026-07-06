@@ -1,0 +1,35 @@
+# 1. Standardize line endings: auto-handle LF across Windows (CRLF) and Mac/Linux (LF)
+* text=auto eol=lf
+
+# 2. Explicitly mark plain text and config files for proper diffing
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.keep text eol=lf
+*.cfg text eol=lf
+
+# 3. Explicitly mark Live2D and art assets as binary
+# This prevents Git from treating models/images as text and corrupting bytes in .cmo3 / .moc3 / .psd files!
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.psd binary
+*.cmo3 binary
+*.can3 binary
+*.moc3 binary
+*.cdi3.json text eol=lf
+*.model3.json text eol=lf
+*.physics3.json text eol=lf
+*.motion3.json text eol=lf
+*.exp3.json text eol=lf
+*.userdata3.json text eol=lf
+
+# -----------------------------------------------------------------------------
+# [Optional: Git LFS (Large File Storage) Recommendations]
+# If your PSD source files or .cmo3 rigging projects are very large (>100MB GitHub limit),
+# it is recommended to install Git LFS and uncomment the two lines below to track large assets:
+#
+# *.psd filter=lfs diff=lfs merge=lfs -text
+# *.cmo3 filter=lfs diff=lfs merge=lfs -text
