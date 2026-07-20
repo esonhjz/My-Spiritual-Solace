@@ -1,0 +1,252 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "ParamGroupFace",
+			"Name": "Angle X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "ParamGroupFace",
+			"Name": "Angle Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "ParamGroupFace",
+			"Name": "Angle Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "ParamGroupEyes",
+			"Name": "Eye L Open"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "ParamGroupEyes",
+			"Name": "Eye R Open"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "ParamGroupEyeballs",
+			"Name": "Eyeball X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "ParamGroupEyeballs",
+			"Name": "Eyeball Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "ParamGroupBrows",
+			"Name": "Brow L Y"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "ParamGroupBrows",
+			"Name": "Brow R Y"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "ParamGroupMouth",
+			"Name": "Mouth Form"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "ParamGroupMouth",
+			"Name": "Mouth Open"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "ParamGroupBody",
+			"Name": "Body Angle X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "ParamGroupBody",
+			"Name": "Body Angle Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "ParamGroupBody",
+			"Name": "Body Angle Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "ParamGroupBody",
+			"Name": "Breath"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "ParamGroupHair",
+			"Name": "Hair Front"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "ParamGroupHair",
+			"Name": "Hair Side"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "ParamGroupHair",
+			"Name": "Hair Back"
+		},
+		{
+			"Id": "ParamSkirt",
+			"GroupId": "ParamGroupClothing",
+			"Name": "Skirt"
+		},
+		{
+			"Id": "ParamShirt",
+			"GroupId": "ParamGroupClothing",
+			"Name": "Shirt"
+		},
+		{
+			"Id": "ParamPants",
+			"GroupId": "ParamGroupClothing",
+			"Name": "Pants"
+		},
+		{
+			"Id": "ParamBust",
+			"GroupId": "ParamGroupClothing",
+			"Name": "Bust"
+		},
+		{
+			"Id": "ParamRotation_leftElbow",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation leftElbow"
+		},
+		{
+			"Id": "ParamRotation_rightElbow",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation rightElbow"
+		},
+		{
+			"Id": "ParamRotation_root",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation root"
+		},
+		{
+			"Id": "ParamRotation_head",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation head"
+		},
+		{
+			"Id": "ParamRotation_leftArm",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation leftArm"
+		},
+		{
+			"Id": "ParamRotation_rightArm",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation rightArm"
+		},
+		{
+			"Id": "ParamRotation_leftLeg",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation leftLeg"
+		},
+		{
+			"Id": "ParamRotation_rightLeg",
+			"GroupId": "ParamGroupBone",
+			"Name": "Rotation rightLeg"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroupFace",
+			"GroupId": "",
+			"Name": "Face"
+		},
+		{
+			"Id": "ParamGroupEyes",
+			"GroupId": "",
+			"Name": "Eye"
+		},
+		{
+			"Id": "ParamGroupEyeballs",
+			"GroupId": "",
+			"Name": "Eyeball"
+		},
+		{
+			"Id": "ParamGroupBrows",
+			"GroupId": "",
+			"Name": "Brow"
+		},
+		{
+			"Id": "ParamGroupMouth",
+			"GroupId": "",
+			"Name": "Mouth"
+		},
+		{
+			"Id": "ParamGroupBody",
+			"GroupId": "",
+			"Name": "Body"
+		},
+		{
+			"Id": "ParamGroupHair",
+			"GroupId": "",
+			"Name": "Hair"
+		},
+		{
+			"Id": "ParamGroupClothing",
+			"GroupId": "",
+			"Name": "Clothing"
+		},
+		{
+			"Id": "ParamGroupBone",
+			"GroupId": "",
+			"Name": "Bone"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "Part_root",
+			"Name": "root"
+		},
+		{
+			"Id": "Part_torso",
+			"Name": "torso"
+		},
+		{
+			"Id": "Part_leftLeg",
+			"Name": "leftLeg"
+		},
+		{
+			"Id": "Part_rightLeg",
+			"Name": "rightLeg"
+		},
+		{
+			"Id": "Part_neck",
+			"Name": "neck"
+		},
+		{
+			"Id": "Part_leftArm",
+			"Name": "leftArm"
+		},
+		{
+			"Id": "Part_rightArm",
+			"Name": "rightArm"
+		},
+		{
+			"Id": "Part_leftKnee",
+			"Name": "leftKnee"
+		},
+		{
+			"Id": "Part_rightKnee",
+			"Name": "rightKnee"
+		},
+		{
+			"Id": "Part_head",
+			"Name": "head"
+		},
+		{
+			"Id": "Part_leftElbow",
+			"Name": "leftElbow"
+		},
+		{
+			"Id": "Part_rightElbow",
+			"Name": "rightElbow"
+		}
+	]
+}
