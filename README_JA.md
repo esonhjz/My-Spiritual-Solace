@@ -48,6 +48,7 @@
 | キャラクター名 | プレビュー | 収録リソース |
 | :--- | :---: | :--- |
 | [フィービー・ジュビ (菲比啾比 / Phoebe Jubi)](./phoebe_jubi/) | <img src="./phoebe_jubi/phoebe-jubi-preview.png" width="150" alt="プレビュー"> | `.moc3` モデル + `.cmo3` プロジェクト + `PSD` ソース |
+| [ムラサメ (丛雨 / Murasame)](./murasame/) | <img src="./murasame/murasame-preview.png" width="150" alt="プレビュー"> | `.moc3` モデル + `.cmo3` プロジェクト + `PSD` ソース |
 
 > 💡 **使用上のヒント**：
 > * **直接使用**：キャラクターフォルダ内の `.moc3` および関連モデルファイルをダウンロードし、**VTube Studio**、**Live2DViewerEX**、デスクトップ動く壁紙などのアプリに直接インポートして使用できます。

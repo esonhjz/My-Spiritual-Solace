@@ -48,6 +48,7 @@ The table below lists the available models and resources in this repository.
 | Character Name | Preview | Included Resources |
 | :--- | :---: | :--- |
 | [Phoebe Jubi (菲比啾比)](./phoebe_jubi/) | <img src="./phoebe_jubi/phoebe-jubi-preview.png" width="150" alt="Preview"> | `.moc3` Model + `.cmo3` Project + `PSD` Source Files |
+| [Murasame (丛雨 / ムラサメ)](./murasame/) | <img src="./murasame/murasame-preview.png" width="150" alt="Preview"> | `.moc3` Model + `.cmo3` Project + `PSD` Source Files |
 
 > 💡 **Usage Guide**:
 > * **Direct Use**: Download the `.moc3` and associated files from the character folder to load them directly into software like **VTube Studio**, **Live2DViewerEX**, or desktop live wallpaper apps.

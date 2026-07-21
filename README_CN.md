@@ -48,6 +48,7 @@
 | 角色名称 | 立绘预览 | 包含资源 |
 | :--- | :---: | :--- |
 | [菲比啾比 (Phoebe Jubi)](./phoebe_jubi/) | <img src="./phoebe_jubi/phoebe-jubi-preview.png" width="150" alt="立绘预览"> | `.moc3` 模型 + `.cmo3` 工程 + `PSD` 源文件 |
+| [丛雨 (Murasame)](./murasame/) | <img src="./murasame/murasame-preview.png" width="150" alt="立绘预览"> | `.moc3` 模型 + `.cmo3` 工程 + `PSD` 源文件 |
 
 > 💡 **食用说明**：
 > * **直接使用**：下载角色文件夹内的 `.moc3` 及配套模型文件，即可导入 **VTube Studio**、**Live2DViewerEX** 或桌面动态壁纸等软件中直接运行互动。

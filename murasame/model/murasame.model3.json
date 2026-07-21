@@ -1,0 +1,11 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "murasame.moc3",
+		"Textures": [
+			"murasame.1024/texture_00.png"
+		],
+		"Physics": "murasame.physics3.json",
+		"DisplayInfo": "murasame.cdi3.json"
+	}
+}

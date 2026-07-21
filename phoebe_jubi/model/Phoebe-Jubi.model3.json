@@ -1,11 +1,11 @@
 {
 	"Version": 3,
 	"FileReferences": {
-		"Moc": "model.moc3",
+		"Moc": "Phoebe-Jubi.moc3",
 		"Textures": [
-			"model.1024/texture_00.png"
+			"Phoebe-Jubi.1024/texture_00.png"
 		],
-		"Physics": "model.physics3.json",
-		"DisplayInfo": "model.cdi3.json"
+		"Physics": "Phoebe-Jubi.physics3.json",
+		"DisplayInfo": "Phoebe-Jubi.cdi3.json"
 	}
 }
